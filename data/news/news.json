@@ -1,7 +1,38 @@
 {
     "version": 1,
-    "generatedAt": "2026-11-28T06:00:21+00:00",
+    "generatedAt": "2026-11-29T06:00:15+00:00",
     "articles": [
+        {
+            "slug": "anthropic-claude-ship-pull-requests",
+            "title": "Anthropic представила Claude Ship для проверки и сопровождения изменений кода",
+            "excerpt": "Claude Ship объединяет проверку запросов на изменение кода, исправление замечаний и решение об одобрении по правилам команды. Два новых агента пока работают в бета-версии.",
+            "category": "AI в разработке",
+            "coverImage": "https://ngnpumsmxqvtkwcenbtu.supabase.co/storage/v1/object/public/news-covers/generated/bdbae5d8-b9ac-4bad-aa5f-47d90683ef1e/anthropic-claude-ship-pull-requests.avif",
+            "coverAlt": "Иллюстрация запроса на изменение кода с этапами проверки, исправления замечаний и одобрения",
+            "publishedAt": "2026-11-28",
+            "updatedAt": "2026-11-28",
+            "publishedAtIso": "2026-11-28T07:00:00+00:00",
+            "updatedAtIso": "2026-11-28T07:00:00+00:00",
+            "readingTimeMinutes": 2,
+            "author": "AI TehCon",
+            "tags": [
+                "Anthropic",
+                "Claude Ship",
+                "GitHub",
+                "разработка ПО"
+            ],
+            "relatedSolutionIds": [],
+            "sourceUrls": [
+                "https://claude.com/resources/articles/introducing-claude-ship",
+                "https://www.streetinsider.com/Reuters/Anthropic%2Blaunches%2BClaude%2BShip%2Bto%2Bhelp%2Bdevelopers%2Bship%2Bcode%2Bfaster/27387388.html",
+                "https://www.itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues"
+            ],
+            "seo": {
+                "title": "Claude Ship: проверка и одобрение изменений кода",
+                "description": "Anthropic запустила Claude Ship для GitHub. Что делают его агенты, кому доступна бета-версия и какие проверки стоит сохранить."
+            },
+            "body": "23 ноября Anthropic представила Claude Ship для работы с запросами на изменение кода в GitHub. Система может проверить изменение, предложить и внести исправления, а затем применить правила команды для его одобрения. Для IT-руководителя главный вопрос — какие изменения допустимо доверить автоматическому одобрению и как сохранить независимую проверку. [Anthropic](https://claude.com/resources/articles/introducing-claude-ship), [Reuters](https://www.streetinsider.com/Reuters/Anthropic%2Blaunches%2BClaude%2BShip%2Bto%2Bhelp%2Bdevelopers%2Bship%2Bcode%2Bfaster/27387388.html)\n\n## Что входит в Claude Ship\n\nВ состав входят уже доступный Code Review и два новых агента в бета-версии. PR Steward реагирует на замечания проверяющих, ошибки автоматических проверок и конфликты слияния; после внесённых изменений он оставляет пояснение. Claude Approvals читает файл с правилами команды в репозитории и может одобрить обычное изменение, если правила это разрешают. Сам PR Steward не одобряет и не сливает изменения. Действующие правила веток и обязательные проверки GitHub продолжают применяться. [Anthropic](https://claude.com/resources/articles/introducing-claude-ship)\n\nРазработчик может запустить процесс командой `/ship` в Claude Code, а администратор — включить его для выбранного репозитория. Anthropic рекомендует сначала использовать режим наблюдения: агент оценивает изменения по правилам, но команда проверяет его решения до передачи ему права одобрения. Это разумная отправная точка для оценки ложных замечаний и пропущенных ошибок; независимых данных о качестве работы Claude Ship на разных корпоративных репозиториях пока нет. [Anthropic](https://claude.com/resources/articles/introducing-claude-ship)\n\n## Доступность и затраты\n\nClaude Ship доступен организациям с планами Claude Team и Enterprise для репозиториев GitHub. Использование оплачивается по токенам и может увеличить расходы; стоимость зависит, в частности, от объёма изменений и частоты проверок. Anthropic также указывает, что функция недоступна организациям с Zero Data Retention, конфигурацией HIPAA или ключами шифрования, управляемыми заказчиком. [Anthropic](https://claude.com/resources/articles/introducing-claude-ship)\n\nAI TehCon занимается анализом процессов и AI-интеграциями. Если команда разрабатывает автоматизацию или интеграции с 1С, можно обсудить, где проверка изменений ускоряет работу, а где необходимо оставить решение за специалистом."
+        },
         {
             "slug": "aws-textract-insights-document-processing",
             "title": "AWS запустила Textract Insights для обработки комплектов документов",
