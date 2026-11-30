@@ -1,7 +1,39 @@
 {
     "version": 1,
-    "generatedAt": "2026-11-29T06:00:15+00:00",
+    "generatedAt": "2026-11-30T06:00:17+00:00",
     "articles": [
+        {
+            "slug": "microsoft-copilot-gpt-6-2-sol-astra",
+            "title": "Microsoft добавила GPT-6.2 Sol и Astra в Copilot",
+            "excerpt": "Microsoft начала предоставлять две модели OpenAI в рабочих сценариях Copilot. Доступ зависит от приложения, настроек организации и условий использования.",
+            "category": "Корпоративный AI",
+            "coverImage": "https://ngnpumsmxqvtkwcenbtu.supabase.co/storage/v1/object/public/news-covers/generated/bdbae5d8-b9ac-4bad-aa5f-47d90683ef1e/microsoft-copilot-gpt-6-2-sol-astra.avif",
+            "coverAlt": "Иллюстрация выбора AI-модели в рабочем интерфейсе с документами и настройками доступа",
+            "publishedAt": "2026-11-29",
+            "updatedAt": "2026-11-29",
+            "publishedAtIso": "2026-11-29T07:00:00+00:00",
+            "updatedAtIso": "2026-11-29T07:00:00+00:00",
+            "readingTimeMinutes": 2,
+            "author": "AI TehCon",
+            "tags": [
+                "Microsoft Copilot",
+                "OpenAI",
+                "GPT-6.2",
+                "Copilot Studio"
+            ],
+            "relatedSolutionIds": [],
+            "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+                "https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867",
+                "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+                "https://vantage365.com/copilot-gpt-6-2-sol-astra-openai-subprocessor/"
+            ],
+            "seo": {
+                "title": "GPT-6.2 Sol и Astra в Microsoft Copilot: доступ и условия",
+                "description": "В каких приложениях Copilot появляются GPT-6.2 Sol и Astra и что администратору проверить перед использованием в компании."
+            },
+            "body": "20 ноября Microsoft сообщила, что начинает предоставлять GPT-6.2 Sol и GPT-6.2 Astra в Microsoft Copilot. Модели появляются в разных рабочих сценариях — от подготовки документов до задач в Copilot Studio. Для компаний это прежде всего вопрос выбора модели, доступа к данным и контроля расходов, а не автоматическое улучшение всех существующих процессов. [Microsoft](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229)\n\n## Где доступны модели\n\nПо сообщению Microsoft, GPT-6.2 Sol постепенно появляется у пользователей, которым предоставлен доступ, в Copilot Chat, Cowork, Studio, а также в Copilot для Excel, PowerPoint и Word. GPT-6.2 Astra разворачивается в Cowork и Studio; в Chat и приложениях Office доступ к ней предусмотрен для участников программы Frontier. Срок появления модели может различаться по регионам и организациям. Отдельное ноябрьское обновление Excel подтверждает наличие Sol в выборе моделей и указывает, что для Astra в Excel нужны участие в Frontier, включённая оплата по использованию и выделенные администратором кредиты. [Анонс Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229), [обновление Excel](https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867)\n\n## Что проверить администратору\n\nMicrosoft сообщает, что Work IQ подбирает для моделей контекст из файлов, встреч, переписки и других рабочих данных в пределах прав конкретного пользователя. Перед развёртыванием стоит проверить эти права: модель сможет использовать доступный сотруднику контент при выполнении его задач. Для Copilot Studio документация отдельно указывает зависимость доступности модели от региона, настроек поставщика и среды Power Platform. Независимый разбор Vantage 365 обращает внимание также на настройки обработки данных и оплаты по использованию. [Microsoft](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229), [документация Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability), [Vantage 365](https://vantage365.com/copilot-gpt-6-2-sol-astra-openai-subprocessor/)\n\nMicrosoft не приводит в анонсе измеренного эффекта для конкретных бизнес-процессов. Практический способ сравнения — дать моделям одинаковые типовые задачи, заранее определить критерии качества и учесть затраты на выполнение. [Microsoft](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229)\n\nAI TehCon занимается анализом бизнес-процессов и AI-интеграциями. Если Copilot планируется связать с корпоративными данными и действиями, можно обсудить права доступа, точки контроля и критерии оценки на конкретной задаче."
+        },
         {
             "slug": "anthropic-claude-ship-pull-requests",
             "title": "Anthropic представила Claude Ship для проверки и сопровождения изменений кода",
