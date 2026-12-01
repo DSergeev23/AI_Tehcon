@@ -1,7 +1,39 @@
 {
     "version": 1,
-    "generatedAt": "2026-11-30T06:00:17+00:00",
+    "generatedAt": "2026-12-01T06:00:16+00:00",
     "articles": [
+        {
+            "slug": "google-workspace-mcp-servers-ai-agents",
+            "title": "Google открыла доступ к MCP-серверам Workspace для корпоративных AI-агентов",
+            "excerpt": "Google перевела MCP-серверы Workspace и инструмент командной строки в общую доступность. Компания также меняет правила подключения AI-агентов к рабочим данным.",
+            "category": "AI-интеграции",
+            "coverImage": "https://ngnpumsmxqvtkwcenbtu.supabase.co/storage/v1/object/public/news-covers/generated/20ef7d4c-42a3-48ce-9963-5ca44688119f/google-workspace-mcp-servers-ai-agents.avif",
+            "coverAlt": "Схема подключения AI-агента к почте, документам и календарю Google Workspace через управляемые MCP-серверы",
+            "publishedAt": "2026-11-30",
+            "updatedAt": "2026-11-30",
+            "publishedAtIso": "2026-11-30T07:00:00+00:00",
+            "updatedAtIso": "2026-11-30T07:00:00+00:00",
+            "readingTimeMinutes": 3,
+            "author": "AI TehCon",
+            "tags": [
+                "Google Workspace",
+                "MCP",
+                "AI-агенты",
+                "корпоративные интеграции"
+            ],
+            "relatedSolutionIds": [],
+            "sourceUrls": [
+                "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise",
+                "https://developers.google.com/workspace/guides/configure-mcp-servers",
+                "https://developers.google.com/workspace/release-notes",
+                "https://theinjection.dev/items/google-workspace-agent-mcp-requirement/"
+            ],
+            "seo": {
+                "title": "Google Workspace открыла MCP-серверы для AI-агентов",
+                "description": "Что меняется в подключении AI-агентов к Google Workspace и какие интеграции компаниям стоит проверить до февраля 2027 года."
+            },
+            "body": "24 ноября Google объявила об общей доступности MCP-серверов Google Workspace и инструмента командной строки Workspace CLI. Для компаний, подключающих AI-агентов к почте, документам и календарям, это означает новый путь интеграции и необходимость проверить существующие подключения. [Google Cloud](https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise), [документация Google](https://developers.google.com/workspace/guides/configure-mcp-servers).\n\n## Что изменилось\n\nУ Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat и Tasks появились управляемые Google MCP-серверы. Они дают агенту набор действий для чтения данных и выполнения задач через стандартный протокол. Для подключения нужен OAuth-клиент, отмеченный как используемый AI-агентом; права пользователя и настройки организации продолжают определять доступ к данным. Согласно журналу изменений Google, развёртывание серверов для отдельных аккаунтов может занять до десяти дней. [Документация по настройке](https://developers.google.com/workspace/guides/configure-mcp-servers), [журнал изменений](https://developers.google.com/workspace/release-notes).\n\nGoogle требует, чтобы AI-агенты работали с данными Workspace через MCP-серверы или Workspace CLI. Техническое применение правила начинается 1 февраля 2027 года. При этом [журнал изменений](https://developers.google.com/workspace/release-notes) уточняет последствие для прямых REST-запросов агентов: такие запросы будут ограничены квотами Standard независимо от выбранного уровня обслуживания. Поэтому владельцам интеграций стоит заранее установить, какие подключения являются агентными, какими OAuth-клиентами они пользуются и укладываются ли в новые квоты. [Google Cloud](https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise).\n\n## Что проверить перед внедрением\n\nАдминистратору нужны перечень агентов с доступом к Workspace, минимально необходимые разрешения и правила подтверждения чувствительных действий. Google сообщает о проверках политик на запросах, журналах действий и подтверждении пользователем отдельных операций, например отправки письма или изменения доступа к файлу. Наличие этих механизмов само по себе не доказывает безопасность конкретного агента: его инструкции, источники данных и действия всё равно нужно проверять на собственном процессе. [Google Cloud](https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise), [независимый разбор анонса](https://theinjection.dev/items/google-workspace-agent-mcp-requirement/).\n\nAI TehCon помогает разбирать бизнес-процессы и проектировать AI-интеграции с корпоративными системами. Если агент уже работает с Workspace или такой доступ планируется, можно обсудить схему разрешений и точки человеческого подтверждения до запуска."
+        },
         {
             "slug": "microsoft-copilot-gpt-6-2-sol-astra",
             "title": "Microsoft добавила GPT-6.2 Sol и Astra в Copilot",
