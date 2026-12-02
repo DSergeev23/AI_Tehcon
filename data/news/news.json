@@ -1,7 +1,40 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-01T06:00:16+00:00",
+    "generatedAt": "2026-12-02T06:00:21+00:00",
     "articles": [
+        {
+            "slug": "openai-cisco-shirudo-linux-protection",
+            "title": "OpenAI и Cisco представили Shirudo для временной защиты Linux-систем",
+            "excerpt": "Открытый проект Shirudo позволяет испытывать защитные изменения на работающих Linux-системах до установки постоянного исправления. Репозиторий пока обозначает проект как предварительную версию.",
+            "category": "AI и инфраструктура",
+            "coverImage": "https://ngnpumsmxqvtkwcenbtu.supabase.co/storage/v1/object/public/news-covers/generated/20ef7d4c-42a3-48ce-9963-5ca44688119f/openai-cisco-shirudo-linux-protection.avif",
+            "coverAlt": "Иллюстрация работающего Linux-сервера и проверяемого защитного правила до установки постоянного исправления",
+            "publishedAt": "2026-12-01",
+            "updatedAt": "2026-12-01",
+            "publishedAtIso": "2026-12-01T07:00:00+00:00",
+            "updatedAtIso": "2026-12-01T07:00:00+00:00",
+            "readingTimeMinutes": 3,
+            "author": "AI TehCon",
+            "tags": [
+                "OpenAI",
+                "Cisco",
+                "Shirudo",
+                "Linux",
+                "информационная безопасность"
+            ],
+            "relatedSolutionIds": [],
+            "sourceUrls": [
+                "https://openai.com/index/introducing-shirudo/",
+                "https://investor.cisco.com/news/news-details/2026/Cisco-and-OpenAI-Launch-Shirudo-A-New-Project-to-Safeguard-Agentic-AI/default.aspx",
+                "https://github.com/shirudo-dev/shirudo",
+                "https://www.techradar.com/pro/security/openai-and-cisco-team-up-to-stop-ai-generated-security-threats-before-they-get-too-big"
+            ],
+            "seo": {
+                "title": "Shirudo от OpenAI и Cisco: временная защита Linux",
+                "description": "OpenAI и Cisco открыли проект Shirudo. Как устроена временная защита Linux-систем и почему её пока нужно оценивать как предварительную разработку."
+            },
+            "body": "23 ноября OpenAI и Cisco представили Shirudo — открытый проект для временной защиты работающих Linux-систем во время подготовки исправления уязвимости. Для бизнеса идея важна там, где обновление критичного сервиса требует времени, но наличие проекта пока не означает готовность к развёртыванию в обычной производственной среде. [OpenAI](https://openai.com/index/introducing-shirudo/), [Cisco](https://investor.cisco.com/news/news-details/2026/Cisco-and-OpenAI-Launch-Shirudo-A-New-Project-to-Safeguard-Agentic-AI/default.aspx).\n\n## Как устроена временная защита\n\nShirudo использует eBPF: небольшая защитная программа может отслеживать и блокировать определённое поведение в работающей системе. Разработчики предлагают сначала проверить такое изменение на атаках и обычной нагрузке, затем передать решение о применении оператору. Проект предусматривает подпись защитных программ и подтверждение загруженного состояния с помощью TPM. AI-агент может помогать создавать и испытывать защиту, но решение о её установке остаётся за специалистами. [Описание OpenAI](https://openai.com/index/introducing-shirudo/), [репозиторий проекта](https://github.com/shirudo-dev/shirudo).\n\nOpenAI сообщает об одном контролируемом испытании: созданная с помощью Codex защита остановила попытку эксплуатации Java4Shell в работающем Elasticsearch без перезапуска. Это демонстрация конкретного сценария, а не доказательство того, что автоматически созданные защиты надёжно работают на разных версиях ядра и под любой нагрузкой. [OpenAI](https://openai.com/index/introducing-shirudo/).\n\n## Почему пока рано считать Shirudo готовым продуктом\n\nВ [репозитории](https://github.com/shirudo-dev/shirudo) Shirudo прямо назван предварительной версией. Для производственного применения указаны дополнительные требования, включая ядро Linux с патчами Shirudo и TPM 2.0. Перед испытанием на своей инфраструктуре команде следует проверить совместимость хостов, влияние защиты на штатный трафик, порядок отката и срок действия временного правила. Независимая публикация подтвердила выход проекта, но не представила проверку его работы в типовой корпоративной эксплуатации. [TechRadar](https://www.techradar.com/pro/security/openai-and-cisco-team-up-to-stop-ai-generated-security-threats-before-they-get-too-big).\n\nAI TehCon занимается анализом процессов и AI-интеграциями. Если команда изучает применение AI в сопровождении инфраструктуры, можно обсудить, какие этапы проверки и согласования стоит сохранить за инженерами."
+        },
         {
             "slug": "google-workspace-mcp-servers-ai-agents",
             "title": "Google открыла доступ к MCP-серверам Workspace для корпоративных AI-агентов",
