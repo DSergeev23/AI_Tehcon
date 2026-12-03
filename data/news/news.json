@@ -1,7 +1,38 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-02T06:00:21+00:00",
+    "generatedAt": "2026-12-03T06:00:42+00:00",
     "articles": [
+        {
+            "slug": "google-deepmind-humanitys-first-exam-reliability",
+            "title": "Google DeepMind выпустила тест на устойчивость ответов AI-моделей",
+            "excerpt": "Humanity’s First Exam проверяет, стабильно ли модели справляются с простыми текстовыми и визуальными заданиями. Для компаний это повод оценивать повторяемость результата на собственных задачах.",
+            "category": "Исследования AI",
+            "coverImage": "https://ngnpumsmxqvtkwcenbtu.supabase.co/storage/v1/object/public/news-covers/generated/20ef7d4c-42a3-48ce-9963-5ca44688119f/google-deepmind-humanitys-first-exam-reliability.avif",
+            "coverAlt": "Серия похожих текстовых и визуальных заданий для проверки повторяемости ответов AI-модели",
+            "publishedAt": "2026-12-02",
+            "updatedAt": "2026-12-02",
+            "publishedAtIso": "2026-12-02T07:00:00+00:00",
+            "updatedAtIso": "2026-12-02T07:00:00+00:00",
+            "readingTimeMinutes": 3,
+            "author": "AI TehCon",
+            "tags": [
+                "Google DeepMind",
+                "Humanity’s First Exam",
+                "оценка AI",
+                "надёжность",
+                "автоматизация"
+            ],
+            "relatedSolutionIds": [],
+            "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+                "https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/"
+            ],
+            "seo": {
+                "title": "Humanity’s First Exam: тест стабильности ответов AI",
+                "description": "Google DeepMind представила HFE — тест повторяемости ответов моделей на простых заданиях. Что он показывает компаниям и где его ограничения."
+            },
+            "body": "24 ноября Google DeepMind представила Humanity’s First Exam (HFE) — тест для проверки того, насколько стабильно языковые модели отвечают на простые вопросы. Он обращает внимание на риск, важный для автоматизации: правильный ответ в одной попытке ещё не показывает, что система справится с похожими задачами каждый раз. [Google DeepMind](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/).\n\n## Что измеряет новый тест\n\nПо данным разработчиков, HFE содержит 544 текстовых и визуальных задания по 20 базовым навыкам. Исследователи проверяют не только отдельный ответ, но и то, как модель ведёт себя при повторении и небольшом изменении условия. Среди примеров — чтение текста и цветов на изображении. Тест опубликован на Kaggle; Google также пригласила сообщество предлагать новые задания. [Google DeepMind](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/).\n\nДля бизнеса это различие полезно при оценке сценариев вроде разбора сканов, переноса сведений из документов или проверки заполненных полей. Редакционный вывод: пробный запуск стоит строить на серии близких случаев, фиксируя не только долю верных ответов, но и ошибки, которые потребуют исправления человеком. Независимый [разбор TechRepublic](https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/) также отмечает, что один удачный ответ не гарантирует точности следующего.\n\n## Чего результаты не доказывают\n\nHFE не измеряет эффективность автоматизации конкретной компании. Как отмечает [TechRepublic](https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/), задания подбирали для выявления слабых мест моделей, а испытания не охватывали полноценные рабочие процессы с внешними инструментами. Опубликованные результаты относятся к методике Google; независимое воспроизведение оценок в изученных материалах не найдено. Поэтому рейтинг HFE можно использовать как повод для собственного теста, но не как прогноз числа ошибок в бухгалтерии, поддержке или документообороте.\n\nAI TehCon помогает анализировать и автоматизировать бизнес-процессы, в том числе с интеграцией AI и 1С. Если вы выбираете модель для конкретной операции, можно обсудить набор контрольных примеров и место проверки человеком в процессе."
+        },
         {
             "slug": "openai-cisco-shirudo-linux-protection",
             "title": "OpenAI и Cisco представили Shirudo для временной защиты Linux-систем",
