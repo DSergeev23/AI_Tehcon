@@ -1,7 +1,38 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-03T06:00:42+00:00",
+    "generatedAt": "2026-12-04T06:00:20+00:00",
     "articles": [
+        {
+            "slug": "google-workspace-mcp-agents-access-rules",
+            "title": "Google открыл MCP-серверы Workspace для AI-агентов и объявил новые правила доступа",
+            "excerpt": "AI-агенты получили управляемый доступ к сервисам Google Workspace через MCP-серверы и командную строку. Компания также назначила сроки перехода с прямых REST-вызовов и изменения квот.",
+            "category": "AI-интеграции",
+            "coverImage": "https://ngnpumsmxqvtkwcenbtu.supabase.co/storage/v1/object/public/news-covers/generated/80534d9d-4a0d-4d21-b592-39af5f2b1894/google-workspace-mcp-agents-access-rules.avif",
+            "coverAlt": "Схема подключения AI-агента к почте, документам и календарю Google Workspace через управляемый шлюз",
+            "publishedAt": "2026-12-03",
+            "updatedAt": "2026-12-03",
+            "publishedAtIso": "2026-12-03T07:00:00+00:00",
+            "updatedAtIso": "2026-12-03T07:00:00+00:00",
+            "readingTimeMinutes": 3,
+            "author": "AI TehCon",
+            "tags": [
+                "Google Workspace",
+                "MCP",
+                "AI-агенты",
+                "интеграции"
+            ],
+            "relatedSolutionIds": [],
+            "sourceUrls": [
+                "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html?hl=en_IR",
+                "https://developers.google.com/workspace/guides/quota-usage-tiers",
+                "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/11/CSA_research_note_platform_agent_access_chokepoints_20261129-csa-styled.pdf"
+            ],
+            "seo": {
+                "title": "Google Workspace: MCP для AI-агентов и новые правила доступа",
+                "description": "Google выпустил MCP-серверы Workspace. Разбираем сроки перехода для AI-агентов, квоты и вопросы, которые бизнесу стоит проверить."
+            },
+            "body": "24 ноября Google объявил об общем выпуске MCP-серверов и командной строки для подключения AI-агентов к Workspace. Для компаний, которые уже связали агентов с почтой, документами и календарём, это означает необходимость проверить способ подключения, права доступа и будущую стоимость запросов. [Объявление Google](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html?hl=en_IR).\n\n## Что изменилось\n\nMCP-серверы предоставляют агентам инструменты для работы с Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat и Tasks. Командная строка предназначена в том числе для агентов, запущенных в локальной среде. Google указывает, что через эти интерфейсы действуют настройки доступа Workspace, а администраторы могут управлять подключёнными агентами и просматривать журнал их действий. Общий выпуск разворачивается поэтапно в течение двух недель после анонса. [Описание выпуска](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html?hl=en_IR).\n\nС 1 февраля 2027 года AI-агенты, получающие данные Workspace, должны использовать MCP-серверы Google или Workspace CLI. При этом [документация по квотам](https://developers.google.com/workspace/guides/quota-usage-tiers) уточняет практическое последствие для агентов, продолжающих обращаться к REST API напрямую: их ограничат квотами стандартного уровня независимо от выбранного тарифа. Это риск снижения пропускной способности, а не объявление о немедленном отключении всех таких интеграций.\n\n## Что проверить до перехода\n\nНа стандартном уровне для выпущенных MCP-серверов предусмотрено до 5000 запросов в день на проект и продукт; некоторые инструменты расходуют несколько запросов за одно действие агента. Для повышенных квот нужен Scaled Tier. С 1 апреля 2027 года запросы к MCP-серверам Gmail, Calendar и Drive на этом уровне будут оплачиваться с первого успешного запроса. Поэтому команде стоит измерить фактическую нагрузку и проверить, какие действия агента требуют подтверждения пользователя. [Правила квот и оплаты](https://developers.google.com/workspace/guides/quota-usage-tiers).\n\nНезависимый [разбор Cloud Security Alliance](https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/11/CSA_research_note_platform_agent_access_chokepoints_20261129-csa-styled.pdf) рекомендует начать с учёта всех проектов и внешних инструментов, которые обращаются к Workspace. Для бизнеса это также повод проверить, сохранятся ли нужные функции после переноса интеграции на новый интерфейс.\n\nAI TehCon помогает разбирать бизнес-процессы и проектировать AI-интеграции с учётом действующих систем и ограничений доступа. Если агенты уже работают с Workspace, можно обсудить проверку их подключений и сценариев до смены правил."
+        },
         {
             "slug": "google-deepmind-humanitys-first-exam-reliability",
             "title": "Google DeepMind выпустила тест на устойчивость ответов AI-моделей",
