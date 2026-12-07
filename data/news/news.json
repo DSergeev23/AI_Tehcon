@@ -1,7 +1,39 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-06T06:00:18+00:00",
+    "generatedAt": "2026-12-07T06:00:18+00:00",
     "articles": [
+        {
+            "slug": "salesforce-chatgpt-crm-plugin-beta",
+            "title": "Salesforce и OpenAI открыли бета-доступ к работе с CRM в ChatGPT",
+            "excerpt": "Сотрудники могут запрашивать данные Salesforce и готовить изменения записей в ChatGPT. Доступ зависит от настроек обеих систем, а обновления CRM требуют подтверждения пользователя.",
+            "category": "AI-интеграции",
+            "coverImage": "https://ngnpumsmxqvtkwcenbtu.supabase.co/storage/v1/object/public/news-covers/generated/03a0879e-401b-434e-996e-d197731048ef/salesforce-chatgpt-crm-plugin-beta.avif",
+            "coverAlt": "Иллюстрация рабочего интерфейса: диалог с AI рядом с карточками клиентов и схемой согласования изменений CRM",
+            "publishedAt": "2026-12-06",
+            "updatedAt": "2026-12-06",
+            "publishedAtIso": "2026-12-06T07:00:00+00:00",
+            "updatedAtIso": "2026-12-06T07:00:00+00:00",
+            "readingTimeMinutes": 3,
+            "author": "AI TehCon",
+            "tags": [
+                "Salesforce",
+                "OpenAI",
+                "ChatGPT",
+                "CRM",
+                "AI-агенты"
+            ],
+            "relatedSolutionIds": [],
+            "sourceUrls": [
+                "https://openai.com/index/expanding-our-salesforce-partnership/",
+                "https://help.salesforce.com/s/articleView?id=platform.chatgpt_about.htm&language=en_US&type=5",
+                "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-chatgpt&tab=e"
+            ],
+            "seo": {
+                "title": "Salesforce в ChatGPT: возможности и условия бета-доступа",
+                "description": "OpenAI и Salesforce расширили интеграцию CRM с ChatGPT. Сценарии работы, права на изменение записей и условия бета-доступа."
+            },
+            "body": "2 декабря OpenAI объявила о расширении интеграции с Salesforce: обновлённый плагин позволяет работать с данными CRM в ChatGPT через текстовый и голосовой интерфейс. Это сокращает переключения между приложениями при подготовке встреч, анализе сделок и работе с коммерческими предложениями. [OpenAI](https://openai.com/index/expanding-our-salesforce-partnership/)\n\n## Что умеет интеграция\n\nПо описанию OpenAI, плагин использует данные Sales Cloud, Marketing Cloud и Revenue Cloud. Сотрудник может запросить сведения о сделке, подготовить письмо клиенту или предложить изменение записи. Агентам dots можно поручать дальнейшую работу с контекстом Salesforce, но доступность этой функции зависит от плана и настроек рабочего пространства. [OpenAI](https://openai.com/index/expanding-our-salesforce-partnership/)\n\nАдминистратор ChatGPT управляет доступом к плагину и разрешением на запись; Salesforce применяет права подключённой учётной записи, бизнес-правила и согласования. Предложенные изменения записей пользователь просматривает и подтверждает на экране. [OpenAI](https://openai.com/index/expanding-our-salesforce-partnership/)\n\n## Что проверить перед внедрением\n\nИнтеграция находится в бета-версии. Согласно [документации Salesforce](https://help.salesforce.com/s/articleView?id=platform.chatgpt_about.htm&language=en_US&type=5), она доступна для редакций Enterprise, Performance, Unlimited и Developer и требует ChatGPT Business или Enterprise. Администратору также нужно включить подключение в Salesforce Go и плагин в рабочем пространстве ChatGPT.\n\nПилот можно построить вокруг конкретного процесса: например, подготовки менеджера к встрече и обновления карточки сделки. Следует отдельно проверить, какие поля доступны каждой роли, какие действия требуют согласования и насколько полезен результат на реальных данных компании. Публичных независимых измерений экономии времени для этой интеграции пока нет.\n\nAI TehCon занимается анализом и автоматизацией бизнес-процессов и AI-интеграциями. Если вы оцениваете работу AI с CRM или другой корпоративной системой, можно обсудить процесс, права доступа и критерии пилота."
+        },
         {
             "slug": "bank-of-england-frontier-ai-cyber-stress-test-2027",
             "title": "Банк Англии включит сценарий с передовым AI в стресс-тест финансового сектора",
