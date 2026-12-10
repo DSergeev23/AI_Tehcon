@@ -8,6 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import RevealOnScroll from '../components/shared/RevealOnScroll';
 import { useLocation } from 'react-router-dom';
 import { readAttribution, resolveLeadContext } from '../lib/leadContext';
+import { CONTACT_API_URL } from '../lib/contactApi';
 
 function formatRussianPhone(value) {
   let digits = value.replace(/\D/g, '');
@@ -82,7 +83,7 @@ export default function Contacts() {
     }
 
     try {
-      const response = await fetch('/api/contact.php', {
+      const response = await fetch(CONTACT_API_URL, {
         method: "POST",
         headers: {
           'Content-Type': 'application/json',

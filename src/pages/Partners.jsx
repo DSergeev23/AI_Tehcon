@@ -4,6 +4,7 @@ import CanonicalLink from '../components/shared/CanonicalLink';
 import RevealOnScroll from '../components/shared/RevealOnScroll';
 import SEOHead from '../components/shared/SEOHead';
 import { pageSEO } from '../lib/seoConfig';
+import { CONTACT_API_URL } from '../lib/contactApi';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
@@ -58,7 +59,7 @@ export default function Partners() {
       return;
     }
     try {
-      const response = await fetch('/api/contact.php', {
+      const response = await fetch(CONTACT_API_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
