@@ -1,3 +1,4 @@
+import { featuredProducts } from '../../lib/internalLinks';
 import React from 'react';
 import { ArrowUpRight, ShoppingBag, Bot, PenTool, Workflow } from 'lucide-react';
 import CanonicalLink from '../shared/CanonicalLink';
@@ -47,6 +48,14 @@ export default function SolutionsSection() {
             );
           })}
         </div>
+        <nav aria-label="Готовые решения" className="mt-6 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+          {featuredProducts.map(link => (
+            <CanonicalLink key={link.href} to={link.href} className="flex items-start justify-between gap-3 border-t border-white/10 px-2 py-4 text-sm text-white/80 hover:text-white">
+              {link.title}<ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0 text-signal" />
+            </CanonicalLink>
+          ))}
+        </nav>
+        <CanonicalLink to="/catalog" className="mt-5 inline-flex items-center gap-2 text-sm text-signal hover:text-white">Весь каталог решений <ArrowUpRight className="h-4 w-4" /></CanonicalLink>
       </div>
     </section>
   );

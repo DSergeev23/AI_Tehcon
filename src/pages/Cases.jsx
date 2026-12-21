@@ -1,16 +1,14 @@
 import React, { useState } from 'react';
 import CaseCard from '../components/cases/CaseCard';
 import SEOHead from '../components/shared/SEOHead';
-import { caseStudies } from '../lib/caseStudies';
+import { allCases } from '../lib/internalLinks';
 import { directions } from '../lib/directions';
-import { marketplaceCases } from '../lib/marketplaceCases';
 import { pageSEO } from '../lib/seoConfig';
 
 
 export default function Cases() {
   const [activeSolution, setActiveSolution] = useState(null);
-  const allCases = [...marketplaceCases, ...caseStudies];
-  const filteredCases = activeSolution ? allCases.filter((caseStudy) => caseStudy.solution === activeSolution) : allCases;
+  const filteredCases = activeSolution ? allCases.filter((caseStudy) => caseStudy.solution === activeSolution || caseStudy.otherDirections?.includes(activeSolution)) : allCases;
 
   return (
     <div className="min-h-screen bg-black text-white">
@@ -25,7 +23,7 @@ export default function Cases() {
       </header>
 
       <main className="mx-auto max-w-[1920px] px-5 py-12 md:px-8 md:py-16 2xl:px-16 3xl:px-24">
-        {caseStudies.length > 0 ? <>
+        {allCases.length > 0 ? <>
           <section aria-label="Отбор кейсов по направлениям" className="mb-10 border-y border-white/[0.08] py-5 md:mb-12">
             <p className="mb-4 text-xs uppercase tracking-[0.16em] text-white/50">Направления решений</p>
             <div className="flex flex-wrap gap-2">

@@ -18,6 +18,9 @@ if (document.documentElement.dataset.newsGenerated === 'true') {
   root.replaceChildren()
   createRoot(root).render(application)
 } else if (root.hasChildNodes()) {
+  // The news publisher fills this empty slot after prerendering. React loads
+  // the current article cards from news.json once the product is mounted.
+  root.querySelector('[data-product-news]')?.replaceChildren()
   hydrateRoot(root, application)
 } else {
   createRoot(root).render(application)

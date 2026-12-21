@@ -1,3 +1,4 @@
+import CaseLinks from '../components/cases/CaseLinks';
 import React from 'react';
 import { useParams } from 'react-router-dom';
 import { ArrowUpRight, Plus } from 'lucide-react';
@@ -99,6 +100,7 @@ export default function CaseDetail() {
           </aside>
         </div>
       </main>
+      <CaseLinks study={caseStudy} />
       <CaseConfidentiality />
       <section className="border-t border-white/[0.08]">
         <div className="mx-auto max-w-5xl px-5 py-12 md:px-8 md:py-16 lg:px-12">

@@ -1,3 +1,5 @@
+import RelatedLinks from '../components/shared/RelatedLinks';
+import { casesForProduct, relatedProducts } from '../lib/internalLinks';
 import React from 'react';
 import { useParams } from 'react-router-dom';
 import CanonicalLink from '../components/shared/CanonicalLink';
@@ -39,10 +41,7 @@ export default function ProductDetail() {
     createProductBreadcrumbSchema(product),
   ];
 
-  const relatedNews = [
-    ...newsArticles.filter((article) => article.relatedSolutionIds?.includes(product.id)),
-    ...newsArticles.filter((article) => !article.relatedSolutionIds?.includes(product.id)),
-  ].slice(0, 3);
+  const relatedNews = newsArticles.filter(article => article.relatedSolutionIds.includes(product.id)).slice(0, 3);
 
   return (
     <div className="min-h-screen bg-black">
@@ -194,6 +193,10 @@ export default function ProductDetail() {
         </div>
       </div>
 
+      <RelatedLinks title="Примеры внедрения" links={casesForProduct(id)} />
+      <RelatedLinks title="Связанные решения" links={relatedProducts(id)} more={{ href: '/catalog/', title: 'Весь каталог' }} />
+
+      <div data-product-news="" />
       {relatedNews.length > 0 && (
         <section className="border-t border-white/[0.08] py-16 md:py-20" aria-labelledby="related-news-title">
           <div className="mx-auto w-full max-w-[1280px] px-5 md:px-8">

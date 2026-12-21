@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import RevealOnScroll from '../shared/RevealOnScroll';
 import ResponsiveImage from '../shared/ResponsiveImage';
+import CanonicalLink from '../shared/CanonicalLink';
+import { featuredCases } from '../../lib/internalLinks';
 import { cases } from '../../lib/cases';
 
 export default function CasesSection() {
@@ -25,9 +27,10 @@ export default function CasesSection() {
 
         {/* Card */}
         <RevealOnScroll delay={0.1}>
-          <div
+          <CanonicalLink
+            to={`/catalog/${current.productId}`}
             key={active}
-            className="relative border premium-panel rounded-sm p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 gap-10 page-enter"
+            className="relative border premium-panel rounded-sm hover:border-primary/50 transition-colors p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 gap-10 page-enter"
           >
             {/* Corner marks */}
             <span className="absolute top-4 left-4 text-white/15 text-xs">+</span>
@@ -55,6 +58,7 @@ export default function CasesSection() {
               <div className="border-t border-white/[0.08] pt-5">
                 <div className="text-sm font-semibold text-white">{current.client}</div>
                 <div className="text-xs text-white/75 mt-0.5">{current.type}</div>
+                <span className="mt-4 inline-block text-sm text-signal">Посмотреть решение →</span>
               </div>
             </div>
 
@@ -69,7 +73,7 @@ export default function CasesSection() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
             </div>
-          </div>
+          </CanonicalLink>
         </RevealOnScroll>
 
         {/* Navigation */}
@@ -105,6 +109,13 @@ export default function CasesSection() {
             </button>
           </div>
         </div>
+        <nav aria-label="Кейсы внедрения" className="mt-10 grid gap-x-8 md:grid-cols-2">
+          {featuredCases.map(link => (
+            <CanonicalLink key={link.href} to={link.href} className="flex items-center justify-between gap-4 border-t border-white/10 py-5 text-sm text-white/80 transition-colors hover:text-white">
+              {link.title}<span aria-hidden="true" className="text-signal">↗</span>
+            </CanonicalLink>
+          ))}
+        </nav>
       </div>
     </section>
   );

@@ -1,3 +1,4 @@
+import { checkInternalLinks } from './check-internal-links.mjs';
 import { readFile, readdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { catalogProducts } from '../src/lib/catalog/index.js';
@@ -19,11 +20,19 @@ const redirectRules = [...(await readFile('dist/.htaccess', 'utf8')).matchAll(/^
   .map((match) => ({ pattern: new RegExp(match[1]), destination: match[2] }));
 const sitemap = await readFile('dist/sitemap.xml', 'utf8');
 const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+const pages = new Map();
+const newsSitemap = await readFile('dist/news-sitemap.xml', 'utf8');
+for (const [, location] of newsSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  const { pathname } = new URL(location);
+  if (!/^\/news\/[a-z0-9-]+\/$/.test(pathname)) throw new Error(`Invalid news location: ${location}`);
+  pages.set(pathname, await readFile(resolve('dist', pathname.slice(1), 'index.html'), 'utf8'));
+}
 const titles = new Map();
 if (!locations.length || new Set(locations).size !== locations.length) failures.push('Empty or duplicate sitemap URLs');
 for (const location of locations) {
   const { pathname } = new URL(location);
   const html = await readFile(resolve('dist', pathname.slice(1), 'index.html'), 'utf8');
+  pages.set(pathname, html);
   const links = html.match(/<link\b[^>]*rel="canonical"[^>]*>/g) || [];
   if (location !== `https://ai-tehcon.ru${pathname}` || !pathname.endsWith('/')
     || links.length !== 1 || !links[0].includes(`href="${location}"`)) {
@@ -34,6 +43,7 @@ for (const location of locations) {
   titles.set(title, pathname);
   if (/name="robots"[^>]*noindex/.test(html)) failures.push(`Non-indexable sitemap page: ${pathname}`);
 }
+checkInternalLinks(pages);
 for (const [slug, destination] of Object.entries(categoryRedirects)) {
   for (const suffix of ['', '/', '/index.html']) {
     const matches = redirectRules.filter((rule) => rule.pattern.test(`catalog/${slug}${suffix}`));

@@ -1,3 +1,5 @@
+import RelatedLinks from '../components/shared/RelatedLinks';
+import { articleProducts } from '../lib/internalLinks';
 import React from 'react';
 import { ArrowLeft, ArrowRight, Clock3, Plus } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
@@ -88,6 +90,7 @@ export default function NewsDetail() {
         </aside>
       </div>
 
+      <RelatedLinks title="Решения по теме" links={articleProducts(article)} />
       <section className="border-t border-white/[0.08]">
         <div className="mx-auto max-w-[1440px] px-5 py-14 md:px-8 md:py-20">
           <div className="mb-8 flex items-end justify-between gap-6">

@@ -41,8 +41,6 @@ jobs:
       - name: Check and prepare static files
         run: |
           test -f dist/index.html
-          rm -f dist/api/contact.php dist/.htaccess
-          node scripts/timeweb/static-redirects.mjs
 
       - name: Set up PHP for news generation
         uses: shivammathur/setup-php@v2
@@ -63,9 +61,13 @@ jobs:
           php -l scripts/timeweb/sync-news.php
           php scripts/timeweb/sync-news.php --self-test
           php scripts/timeweb/sync-news.php scripts/timeweb/news-sync.config.github.php
+          node scripts/timeweb/link-news.mjs
           test -s dist/news/index.html
           test -s dist/data/news/news.json
           test -s dist/news-sitemap.xml
+          npm run check:prerender
+          rm -f dist/api/contact.php dist/.htaccess
+          node scripts/timeweb/static-redirects.mjs
 
       - name: Publish built files to app-platform branch
         id: publish

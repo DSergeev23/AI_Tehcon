@@ -5,6 +5,7 @@ export const marketplaceSolutionGroups = [
     solutions: [
       {
         id: 'marketplace-financial-auditor',
+        relatedProductIds: ['marketplace-report-1c-reconciliation', 'smart-bank-reconciliation'],
         title: 'Финансовая сверка Ozon для продавца зоотоваров: 12 часов → 4 часа',
         description: 'ИИ-аудитор сверяет Ozon, 1С и банк за месяц: бухгалтер тратит 4 часа вместо 12 и проверяет расхождение выплаты 8 400 ₽.',
         image: '/images/marketplace-financial-auditor-report.svg',
@@ -12,6 +13,7 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-financial-director',
+        relatedProductIds: ['ai-financial-plan-fact-analysis', 'ai-cfo-assistant'],
         title: 'P&L для производителя детской одежды: 16 часов → 4 часа',
         description: 'ИИ-финансовый директор сводит WB и Ozon и объясняет отклонение операционной прибыли от плана на 250 000 ₽.',
         image: '/images/marketplace-financial-director-report.svg',
@@ -19,6 +21,7 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-unit-economist',
+        relatedProductIds: ['ai-pricing-discount-assistant', 'marketplace-custom-ai-analyst'],
         title: 'Юнит-экономика для продавца товаров для дома: 8 часов → 2 часа',
         description: 'ИИ-экономист проверяет 75 SKU Ozon: товаров ниже целевой маржи 15% стало 9 вместо 24 за первый месяц.',
         image: '/images/marketplace-unit-economist-report.svg',
@@ -32,6 +35,7 @@ export const marketplaceSolutionGroups = [
     solutions: [
       {
         id: 'marketplace-ai-marketer',
+        relatedProductIds: ['ai-wb-ozon-ad-campaign-control', '1c-ad-campaigns-ai-analyst'],
         title: 'ИИ-маркетолог для рекламы WB и Ozon',
         description: 'Для бренда косметики группирует восемь SKU по отдаче рекламы WB, проверяет кластеры слабых товаров и предлагает план лимитов.',
         image: '/images/marketplace-ai-marketer-report.svg',
@@ -39,6 +43,7 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-ad-analyst',
+        relatedProductIds: ['ai-wb-ozon-ad-campaign-control', 'marketplace-custom-ai-analyst'],
         title: 'ИИ-аналитик рекламы WB и Ozon',
         description: 'Для магазина зоотоваров сравнивает CPC и CPA на Ozon, считает ДРР и ROMI и предлагает перенос лимита.',
         image: '/images/marketplace-ad-analyst-report.svg',
@@ -46,6 +51,8 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-card-seo-specialist',
+        relatedProductIds: ['ai-wb-ozon-product-listing-optimization', 'marketplace-product-cards-autogeneration'],
+        otherDirections: ['content-factory'],
         title: 'ИИ-SEO-специалист по карточкам WB и Ozon',
         description: 'Для продавца кухонных контейнеров группирует запросы и готовит заголовок и описание карточки по свойствам товара.',
         image: '/images/marketplace-card-seo-specialist-report.svg',
@@ -59,6 +66,8 @@ export const marketplaceSolutionGroups = [
     solutions: [
       {
         id: 'marketplace-content-manager',
+        relatedProductIds: ['marketplace-product-cards-autogeneration', 'ai-wb-ozon-product-listing-optimization'],
+        otherDirections: ['content-factory'],
         title: 'ИИ-контент-менеджер карточек WB и Ozon',
         description: 'Для производителя туристических рюкзаков готовит атрибуты, структуру галереи и текст карточки Ozon по паспорту товара.',
         image: '/images/marketplace-content-manager-report.svg',
@@ -66,6 +75,7 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-review-manager',
+        relatedProductIds: ['marketplace-automatic-review-replies', 'ai-reviews-returns-analysis', 'buyer-review-question-automation'],
         title: 'ИИ-менеджер по отзывам и вопросам WB и Ozon',
         description: 'Для бренда спортивной одежды разбирает отзывы и вопросы WB, готовит ответы и выделяет повторяющиеся проблемы.',
         image: '/images/marketplace-review-manager-report.svg',
@@ -79,6 +89,7 @@ export const marketplaceSolutionGroups = [
     solutions: [
       {
         id: 'marketplace-competitor-analyst',
+        relatedProductIds: ['competitor-price-promotion-monitoring', 'marketplace-niche-discovery'],
         title: 'ИИ-аналитик конкурентов WB и Ozon',
         description: 'Для производителя настольных светильников показывает изменение доли ниши, ассортимента, наличия и цен конкурентов на Ozon.',
         image: '/images/marketplace-competitor-analyst-report.svg',
@@ -86,6 +97,7 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-category-manager',
+        relatedProductIds: ['marketplace-niche-discovery', 'inventory-turnover-dead-stock-control'],
         title: 'ИИ-категорийный менеджер для WB и Ozon',
         description: 'Для импортёра фитнес-оборудования сравнивает спрос, конкуренцию и маржу двух видов роликов до закупки.',
         image: '/images/marketplace-category-manager-report.svg',
@@ -93,6 +105,7 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-promo-manager',
+        relatedProductIds: ['ai-pricing-discount-assistant', 'competitor-price-promotion-monitoring'],
         title: 'ИИ-менеджер по акциям WB и Ozon',
         description: 'Для производителя листового чая рассчитывает три скидки WB и порог заказов, при котором акция сохраняет прибыль.',
         image: '/images/marketplace-promo-manager-report.svg',
@@ -106,6 +119,7 @@ export const marketplaceSolutionGroups = [
     solutions: [
       {
         id: 'marketplace-supply-manager',
+        relatedProductIds: ['inventory-replenishment-recommendations', 'ai-marketplace-demand-forecast', '1c-marketplace-procurement-assistant'],
         title: 'ИИ-менеджер по поставкам WB и Ozon',
         description: 'Для производителя автомобильных щёток рассчитывает пополнение по кластерам Ozon и срочное перемещение до приёмки партии.',
         image: '/images/marketplace-supply-manager-report.svg',
@@ -113,6 +127,7 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-duty-analyst',
+        relatedProductIds: ['marketplace-custom-ai-analyst', 'marketplace-order-cancellation-control'],
         title: 'ИИ-дежурный аналитик WB и Ozon',
         description: 'Для продавца пластика 3D-печати на WB выявляет падение продаж SKU, рост ДРР и возвратов и передаёт сигналы ответственным.',
         image: '/images/marketplace-duty-analyst-report.svg',
@@ -126,6 +141,8 @@ export const marketplaceSolutionGroups = [
     solutions: [
       {
         id: 'marketplace-operations-director',
+        relatedProductIds: ['marketplace-custom-ai-analyst', 'ai-agent-for-1c-chat-voice-analytics'],
+        otherDirections: ['business-process-automation'],
         title: 'ИИ-операционный директор для WB и Ozon',
         description: 'Для производителя велоаксессуаров связывает расписание агентов, свежесть обменов и общий утренний обзор магазина.',
         image: '/images/marketplace-operations-director-report.svg',
@@ -133,6 +150,8 @@ export const marketplaceSolutionGroups = [
       },
       {
         id: 'marketplace-personal-assistant',
+        relatedProductIds: [],
+        otherDirections: ['business-process-automation'],
         title: 'ИИ-личный ассистент владельца бизнеса',
         description: 'Для владельца издательства настольных игр разбирает личную переписку, календарь и дела вне магазина, готовит черновики на согласование.',
         image: '/images/marketplace-personal-assistant-report.svg',
@@ -143,4 +162,4 @@ export const marketplaceSolutionGroups = [
 ];
 
 
-export const marketplaceCases = marketplaceSolutionGroups.flatMap((group) => group.solutions.map((item) => ({ ...item, slug: item.id, authorId: 'sergeev', solution: 'ai-for-marketplace', category: 'Кейс · Маркетплейсы', excerpt: item.description, coverImage: item.image, coverAlt: item.alt })));
+export const marketplaceCases = marketplaceSolutionGroups.flatMap((group) => group.solutions.map((item) => ({ ...item, topic: group.id, slug: item.id, authorId: 'sergeev', solution: 'ai-for-marketplace', category: 'Кейс · Маркетплейсы', excerpt: item.description, coverImage: item.image, coverAlt: item.alt })));

@@ -9,6 +9,7 @@ const navLinks = [
 { label: 'О компании', to: '/about' },
 { label: 'Ключевые сотрудники', to: '/about/team' },
 { label: 'Новости', to: '/news' },
+{ label: 'Каталог решений', to: '/catalog' },
 { label: 'Кейсы', to: '/cases' },
 { label: 'Партнёрам', to: '/partners' },
 { label: 'Контакты', to: '/contacts' }];

@@ -1,3 +1,4 @@
+import CaseLinks from './CaseLinks';
 import React from 'react';
 import CanonicalLink from '../shared/CanonicalLink';
 import CaseConfidentiality from './CaseConfidentiality';
@@ -34,6 +35,7 @@ export default function MarketplaceCaseDetail({ caseStudy }) {
       <p className="mt-6 text-sm text-white/60">Автор: <CanonicalLink to={`/about/team/#${author.id}`} className="text-white/85 underline underline-offset-4 hover:text-primary">{author.name}</CanonicalLink>, {author.role.toLowerCase()}.</p>
     </div></header>
     <div className="mx-auto max-w-5xl px-5 md:px-8 py-12 md:py-16">{!imageInContent && <ResponsiveImage src={caseStudy.image} alt={caseStudy.alt} sizes="(min-width: 1024px) 960px, 100vw" className="w-full border border-white/10" />}<div className="mt-8"><SectionsRenderer content={content} fallbackText={product.fullDescription} /></div></div>
+    <CaseLinks study={caseStudy} />
     <CaseConfidentiality />
     <section className="border-t border-white/10"><div className="mx-auto max-w-5xl px-5 md:px-8 py-16"><h2 className="font-serif text-4xl">Есть похожая задача?</h2><div className="mt-8 flex flex-wrap gap-4"><CanonicalLink to="/contacts/" className="signal-button px-6 py-3 font-medium">Обсудить задачу ↗</CanonicalLink><CanonicalLink to="/cases/" className="border border-white/20 px-6 py-3 hover:border-primary">Все кейсы →</CanonicalLink></div></div></section>
   </article>;

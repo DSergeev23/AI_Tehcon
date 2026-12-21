@@ -1,3 +1,5 @@
+import RelatedLinks from '../components/shared/RelatedLinks';
+import { casesForDirection } from '../lib/internalLinks';
 import React from 'react';
 import { ArrowRight, Plus } from 'lucide-react';
 import CanonicalLink from '../components/shared/CanonicalLink';
@@ -80,6 +82,7 @@ export default function Direction({ direction }) {
           {[['Разбираем процесс', 'Обсуждаем задачу, данные и ограничения. Определяем объём работ, стоимость и критерии результата.'], ['Проверяем на пилоте', 'Собираем ограниченный сценарий и проверяем его на согласованных примерах. Оцениваем качество и участие сотрудников.'], ['Внедряем и сопровождаем', 'Подключаем согласованные системы, передаём инструкции и договариваемся о поддержке.']].map(([title, body], i) => <li key={title}><span className="text-sm text-primary">0{i + 1} /</span><h3 className="mt-4 text-xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-white/65">{body}</p></li>)}
         </ol>
       </section>
+      <RelatedLinks title="Примеры внедрения" links={casesForDirection(d.slug)} width="max-w-[1440px]" more={{ href: '/cases/', title: 'Все кейсы' }} />
       <DirectionPricing example={example} />
       <section className={`${container} py-16 md:py-20`}>
         <h2 className="mb-8 font-serif text-4xl">Частые вопросы</h2>

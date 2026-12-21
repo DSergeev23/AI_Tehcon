@@ -66,13 +66,14 @@ jobs:
             exit 0
           fi
 
+          node source/scripts/timeweb/link-news.mjs "$root" site
           rsync -a --delete "$root/news/" site/news/
           cp "$root/data/news/news.json" site/data/news/news.json
           cp "$root/news-sitemap.xml" site/news-sitemap.xml
           git -C site config user.name "github-actions[bot]"
           git -C site config user.email \
             "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C site add -A -- news/ data/news/news.json news-sitemap.xml
+          git -C site add -A -- catalog/ news/ data/news/news.json news-sitemap.xml
           git -C site commit -m "Publish updated news"
           git -C site push origin HEAD:refs/heads/app-platform
           echo "changed=true" >> "$GITHUB_OUTPUT"

@@ -4,6 +4,7 @@ export const caseStudies = [
   {
     authorId: 'lomakin',
     slug: 'telegram-lead-generator-optics-network',
+    topic: 'communications',
     title: 'Telegram-лидогенерация для сети магазинов оптики',
     seoTitle: 'Telegram-лидогенерация для сети оптики — кейс AI TehCon',
     dateModified: '2026-09-15',
@@ -73,6 +74,7 @@ export const caseStudies = [
   {
     authorId: 'lomakin',
     slug: 'it-integrator-daily-news-autoposting',
+    topic: 'communications',
     title: 'Ежедневный автопостинг новостей для IT-интегратора',
     seoTitle: 'Автопостинг новостей для IT-интегратора — кейс AI TehCon',
     dateModified: '2026-09-15',
@@ -148,6 +150,8 @@ export const caseStudies = [
   {
     authorId: 'lomakin',
     slug: 'ut115-marketplace-reports-financial-reconciliation',
+    topic: 'marketplace-finance-solutions',
+    otherDirections: ['ai-for-1c'],
     title: 'Сверка отчётов Ozon и Wildberries с 1С:УТ 11.5',
     seoTitle: 'Сверка отчётов маркетплейсов с 1С:УТ 11.5 — кейс AI TehCon',
     dateModified: '2026-09-15',
@@ -223,6 +227,7 @@ export const caseStudies = [
   {
     authorId: 'lomakin',
     slug: 'upp-competitor-price-analysis-ice-cream',
+    topic: 'marketplace-market-assortment-solutions',
     title: 'Анализ цен конкурентов для поставщика мороженого в 1С:УПП',
     seoTitle: 'Анализ цен конкурентов в 1С:УПП — кейс AI TehCon',
     dateModified: '2026-09-15',
@@ -298,6 +303,7 @@ export const caseStudies = [
   {
     authorId: 'lomakin',
     slug: 'upp-procurement-commercial-offers-excel',
+    topic: 'procurement',
     title: 'Автоматизация анализа предложений поставщиков в 1С:УПП',
     seoTitle: 'Анализ предложений поставщиков в 1С:УПП — кейс AI TehCon',
     dateModified: '2026-09-15',
@@ -373,6 +379,7 @@ export const caseStudies = [
   {
     authorId: 'lomakin',
     slug: 'supplier-contract-penalty-analysis-delivery-mismatch',
+    topic: 'procurement',
     title: 'Контроль договоров поставки в 1С:УПП',
     seoTitle: 'Контроль договоров поставки в 1С:УПП — кейс AI TehCon',
     dateModified: '2026-09-15',
@@ -456,6 +463,7 @@ export const caseStudies = [
   {
     authorId: 'lomakin',
     slug: 'daily-1c-sales-reports-critical-discount-error',
+    topic: 'marketplace-operations-solutions',
     title: 'Автоматизация анализа продаж в 1С:УТ 11.5',
     seoTitle: 'Автоматизация анализа продаж в 1С:УТ 11.5 — кейс AI TehCon',
     dateModified: '2026-09-15',
