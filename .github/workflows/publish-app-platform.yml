@@ -42,6 +42,7 @@ jobs:
         run: |
           test -f dist/index.html
           rm -f dist/api/contact.php dist/.htaccess
+          node scripts/timeweb/static-redirects.mjs
 
       - name: Set up PHP for news generation
         uses: shivammathur/setup-php@v2

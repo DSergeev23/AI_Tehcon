@@ -28,9 +28,14 @@ RewriteRule ^catalog/marketplace-duty-analyst(?:/index\.html|/)?$ https://ai-teh
 RewriteRule ^catalog/marketplace-operations-director(?:/index\.html|/)?$ https://ai-tehcon.ru/cases/marketplace-operations-director/ [R=301,L,NE]
 RewriteRule ^catalog/marketplace-personal-assistant(?:/index\.html|/)?$ https://ai-tehcon.ru/cases/marketplace-personal-assistant/ [R=301,L,NE]
 
+# Only redirect explicit requests, never Apache's internal DirectoryIndex lookup.
+RewriteCond %{THE_REQUEST} \s/+[^?\s]*index\.html[?\s]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(.*/)?index\.html$ https://ai-tehcon.ru/$1 [R=301,L]
+
 # Add the canonical trailing slash before Apache's DirectorySlash can create
 # an extra redirect with the wrong protocol behind Timeweb's nginx proxy.
-RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_URI} !/$
 RewriteCond %{REQUEST_URI} !\.[A-Za-z0-9]{1,10}$
 RewriteRule ^(.+)$ https://ai-tehcon.ru/$1/ [R=301,L,NE]

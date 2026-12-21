@@ -18,6 +18,22 @@ const failures = [];
 const redirectRules = [...(await readFile('dist/.htaccess', 'utf8')).matchAll(/^RewriteRule (\^catalog\/\S+) (\S+) \[R=301,L,NE\]$/gm)]
   .map((match) => ({ pattern: new RegExp(match[1]), destination: match[2] }));
 const sitemap = await readFile('dist/sitemap.xml', 'utf8');
+const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+const titles = new Map();
+if (!locations.length || new Set(locations).size !== locations.length) failures.push('Empty or duplicate sitemap URLs');
+for (const location of locations) {
+  const { pathname } = new URL(location);
+  const html = await readFile(resolve('dist', pathname.slice(1), 'index.html'), 'utf8');
+  const links = html.match(/<link\b[^>]*rel="canonical"[^>]*>/g) || [];
+  if (location !== `https://ai-tehcon.ru${pathname}` || !pathname.endsWith('/')
+    || links.length !== 1 || !links[0].includes(`href="${location}"`)) {
+    failures.push(`Invalid canonical at ${location}: ${links.join(', ')}`);
+  }
+  const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+  if (!title || titles.has(title)) failures.push(`Missing or duplicate title at ${pathname}: ${titles.get(title)}`);
+  titles.set(title, pathname);
+  if (/name="robots"[^>]*noindex/.test(html)) failures.push(`Non-indexable sitemap page: ${pathname}`);
+}
 for (const [slug, destination] of Object.entries(categoryRedirects)) {
   for (const suffix of ['', '/', '/index.html']) {
     const matches = redirectRules.filter((rule) => rule.pattern.test(`catalog/${slug}${suffix}`));
@@ -64,6 +80,7 @@ for (const direction of directions) {
 
 const notFoundPath = resolve('dist', '404.html');
 const notFoundHtml = await readFile(notFoundPath, 'utf8');
+if (notFoundHtml.includes('rel="canonical"')) failures.push('404 must not declare a canonical');
 const missingNotFoundMarkup = [
   ['404 title', /<title>Страница не найдена — AI TehCon<\/title>/],
   ['noindex', /<meta[^>]+name="robots"[^>]+content="noindex, follow"/],
@@ -99,4 +116,4 @@ if (failures.length > 0) {
   throw new Error(`Product prerender SEO check failed:\n${failures.join('\n')}`);
 }
 
-console.log(`Verified ${directions.length} direction pages, complete service links, ${catalogProducts.length} product breadcrumbs and 404.html.`);
+console.log(`Verified ${locations.length} sitemap canonicals and unique titles, ${directions.length} direction pages, complete service links, ${catalogProducts.length} product breadcrumbs and 404.html.`);
